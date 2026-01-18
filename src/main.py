@@ -1,25 +1,27 @@
-#  
+#
 #  Import LIBRARIES
-from fastapi import FastAPI, APIRouter
+from fastapi import APIRouter, FastAPI
+
 #  Import FILES
-# 
+# from routes.task import task_router
+#
 #  ______________________
 
 
 app = FastAPI()
-router2=APIRouter()
+router = APIRouter()
 
 
-
-@router2.get("/")
-def main():
+@router.get(path="/hello")
+def main() -> dict[str, str]:
     return {"message": "Hello World"}
 
-app.include_router(router=router2)
+
+app.include_router(router=router)
 
 
-#  
+#
 #  Import LIBRARIES
 #  Import FILES
-# 
+#
 #  ______________________
