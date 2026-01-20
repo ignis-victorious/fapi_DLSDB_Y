@@ -3,8 +3,8 @@
 from fastapi import APIRouter, FastAPI
 
 #  Import FILES
-# from routes.task import task_router
-#
+from .routes.task import task_router
+
 #  ______________________
 
 
@@ -18,6 +18,7 @@ def main() -> dict[str, str]:
 
 
 app.include_router(router=router)
+app.include_router(router=task_router)
 
 
 #
