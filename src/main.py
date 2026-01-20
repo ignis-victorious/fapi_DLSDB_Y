@@ -18,7 +18,7 @@ def main() -> dict[str, str]:
 
 
 app.include_router(router=router)
-app.include_router(router=task_router)
+app.include_router(router=task_router, prefix="/tasks")
 
 
 #
